@@ -38,6 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Handle hash-based navigation from external pages (e.g., examples.html)
     handleHashNavigation();
+    window.addEventListener('hashchange', handleHashNavigation);
 });
 
 // Handle hash-based navigation
